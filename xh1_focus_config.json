@@ -1,0 +1,45 @@
+{
+  "project": "xh1_focus",
+  "stage": "F0+F1",
+  "target_firmware_baseline": "2.15",
+  "constraints": {
+    "modify_firmware": false,
+    "modify_lens_driver": false,
+    "fabricate_baseline_data": false
+  },
+  "f0_protocol": {
+    "pilot_trials_min": 3,
+    "formal_trials_min": 10,
+    "nr_token": "NR",
+    "recommended_af_modes": [
+      "AF-C Wide/Tracking",
+      "AF-C Zone",
+      "AF-C Single Point"
+    ],
+    "recommended_af_presets": [
+      "default",
+      "ignore_obstacles",
+      "custom"
+    ],
+    "recommended_scenes": [
+      "clear",
+      "short_occlusion",
+      "dual_cross",
+      "long_occlusion",
+      "exit_frame",
+      "target_switch"
+    ]
+  },
+  "f1_offline_defaults": {
+    "note": "Offline desktop research defaults only; not X-H1 firmware specifications.",
+    "high_score_threshold": 0.6,
+    "low_score_threshold": 0.25,
+    "min_iou_high": 0.25,
+    "min_iou_low": 0.15,
+    "max_center_dist_norm": 0.55,
+    "min_area_ratio": 0.55,
+    "max_occlusion_hold_ms": 600,
+    "reacquire_min_confirm_frames": 1,
+    "velocity_alpha": 0.5
+  }
+}

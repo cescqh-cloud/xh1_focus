@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+
+# Raw camera test media (keep git repo lightweight)
+*.RAF
+*.JPG
+*.JPEG
+*.MOV
+*.MP4
+*.HIF
+
+# Local observations and lowercase camera media
+*.local.csv
+*.raf
+*.jpg
+*.jpeg
+*.mov
+*.mp4
+*.hif

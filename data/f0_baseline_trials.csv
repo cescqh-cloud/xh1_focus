@@ -1,0 +1,1 @@
+trial_id,firmware,build_sha256,lens,lens_fw,af_mode,af_preset,scene,frame_count,scorable_frames,sharp_frames,background_switches,reacquire_frames,notes,box_switches,unscorable_frames,missed_frames,sample_interval_ms,reacquire_ms,target_switch_ms,false_hold_frames,device_anomalies
